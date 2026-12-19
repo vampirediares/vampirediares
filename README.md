@@ -4,7 +4,8 @@
 
 
 <img width="540" height="34" alt="05" src="https://github.com/user-attachments/assets/dfe9c3c8-a1df-45aa-8828-1232a9229719" />
-ME!! 🩸 /> ![](https://komarev.com/ghpvc/?username=vampirediares&label=vampires&message=69&color=601515)
+ME!! 🩸 /> 
+
 
 
 - crazy. impulsive. vampire. per se i am davhie!! hisssss. i am a system. im DIAGNOSED with did. i have frequent mood changes and switches. which i usually cant tell whenever i do unless something triggers. me PER se. i also dissociate easily so if i have trouble replying taht might be a reason.
