@@ -8,7 +8,7 @@ ME!! 🩸
 
 
 
-- crazy. impulsive. vampire. per se i am davhie!! hisssss. i am a system. im DIAGNOSED with did. i have frequent mood changes and switches. which i usually cant tell whenever i do unless something triggers. me PER se. i also dissociate easily so if i have trouble replying that might be a reason. my bestfriend milliesaxe!! forever and ever!!! i love u , special gal!!
+- crazy. impulsive. vampire. per se i am davhie!! hisssss. i am a system. im DIAGNOSED with did. i have frequent mood changes and switches. which i usually cant tell whenever i do unless something triggers. me PER se. i also dissociate easily + im antisocial. so if i have trouble replying that might be a reason. my bestfriend milliesaxe!! forever and ever!!! i love u , my special gal!!
 
 <img width="99" height="57" alt="Tumblr-l-131091688425147" src="https://github.com/user-attachments/assets/929a09c3-186f-4ec7-aaa6-3baf1047102c" /><img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/7a423c1a-0c3a-428d-8cd1-e042225a983a" /><img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/3b095fdf-cfa2-4718-a006-7b119ccb51cb" /><img width="99" height="56" alt="IMG_6534" src="https://github.com/user-attachments/assets/4484a055-1b1d-4a25-99fd-20ec34a613e8" /><img width="99" height="56" alt="IMG_6528" src="https://github.com/user-attachments/assets/aa66597d-71b6-40a8-b305-005615891fb7" />
 
