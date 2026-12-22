@@ -27,6 +27,10 @@ ME!! 🩸
 - 09:28 PM[nenballs] then befriend yoself
 
 
-
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul63egidbagvs63vnzvkha7q64&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul63egidbagvs63vnzvkha7q64&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=000000&bar_color_cover=true">
+  </a>
+</p>
 
 <img width="65" height="20" alt="image" src="https://github.com/user-attachments/assets/93947c09-c4b1-403e-8247-6f7b351d53c6" />  #NOFRIENDS
