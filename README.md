@@ -24,7 +24,7 @@ ME!! 🩸
 - 09:27 PM[U R SUPER SUPER CYTE!!🥹 c -🎄] im not obsessed with u
 - 09:27 PM [nenballs] well swipe dat card
 - 09.27 PM[U R SUPER SUPER CYTE!!🥹 c -🎄] bmf im friendless
--09:28 PM[nenballs] then befriend yoself
+- 09:28 PM[nenballs] then befriend yoself
 
 
 
