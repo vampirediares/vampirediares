@@ -10,5 +10,6 @@ ME!! 🩸
 
 - crazy. impulsive. vampire. per se i am davhie!! hisssss. i am a system. im DIAGNOSED with did. i have frequent mood changes and switches. which i usually cant tell whenever i do unless something triggers. me PER se. i also dissociate easily so if i have trouble replying that might be a reason. my bestfriend milliesaxe!! forever and ever!!! i love u , special gal!!
 
+<img width="99" height="57" alt="Tumblr-l-131091688425147" src="https://github.com/user-attachments/assets/929a09c3-186f-4ec7-aaa6-3baf1047102c" />
 
 <img width="65" height="20" alt="image" src="https://github.com/user-attachments/assets/93947c09-c4b1-403e-8247-6f7b351d53c6" />  #NOFRIENDS
