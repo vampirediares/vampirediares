@@ -25,4 +25,8 @@ ME!! 🩸
 - 09:27 PM [nenballs] well swipe dat card
 - 09.27 PM[U R SUPER SUPER CYTE!!🥹 c -🎄] bmf im friendless
 -09:28 PM[nenballs] then befriend yoself
+
+
+
+
 <img width="65" height="20" alt="image" src="https://github.com/user-attachments/assets/93947c09-c4b1-403e-8247-6f7b351d53c6" />  #NOFRIENDS
