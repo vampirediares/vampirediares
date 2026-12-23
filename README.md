@@ -26,9 +26,9 @@ ME!! 🩸
 - 09.27 PM[U R SUPER SUPER CYTE!!🥹 c -🎄] bmf im friendless
 - 09:28 PM[nenballs] then befriend yoself
 
-
+[ponytowns damon salvatore <3 , ponytowns katherine pierce yume](https://github.com/pt-everypony)
 <p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul63egidbagvs63vnzvkha7q64&redirect=true"> [ponytowns damon salvatore <3 , ponytowns katherine pierce yume] 
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul63egidbagvs63vnzvkha7q64&redirect=true">   
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul63egidbagvs63vnzvkha7q64&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=000000&bar_color_cover=true">
   </a>
 </p>
