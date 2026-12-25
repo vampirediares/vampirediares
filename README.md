@@ -6,7 +6,7 @@
 <img width="540" height="34" alt="05" src="https://github.com/user-attachments/assets/dfe9c3c8-a1df-45aa-8828-1232a9229719" />
 ME!! 🩸
 
-![](https://img.shields.io/static/v1?label=kill-count&message=3&color=red)
+![](https://img.shields.io/static/v1?label=kill-count&message=3&color=570909)
 
 
 
