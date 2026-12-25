@@ -37,4 +37,4 @@ ME!! 🩸
   </a>
 </p>
 
-<img width="65" height="20" alt="image" src="https://github.com/user-attachments/assets/93947c09-c4b1-403e-8247-6f7b351d53c6" />  #NOFRIENDS
+
